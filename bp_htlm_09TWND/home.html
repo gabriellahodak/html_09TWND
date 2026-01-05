@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabriella Hodak - Projectdocumentatie GDM 2</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        deepred: 'rgb(50, 15, 15)',
+                        offwhite: '#e2e2e2',
+                        gold: '#fbbf24', // amber-400
+                        goldhover: '#f59e0b', // amber-500
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .btn {
+                @apply bg-gold text-deepred font-bold py-3 px-8 rounded-full shadow-lg transition-all duration-300 transform hover:scale-105 hover:bg-goldhover hover:shadow-xl active:scale-95;
+            }
+            .nav-item {
+                @apply block text-center py-4 px-6 bg-black/20 rounded-lg border border-white/5 transition-all duration-300 hover:bg-gold hover:text-deepred hover:scale-105 hover:shadow-lg font-bold text-lg;
+            }
+        }
+    </style>
+</head>
+<body class="bg-deepred text-offwhite min-h-screen flex flex-col font-sans selection:bg-gold selection:text-deepred">
+
+    <!-- Header / Nav -->
+    <header class="p-6 border-b border-white/10 sticky top-0 bg-deepred/95 backdrop-blur-sm z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="text-xl font-bold tracking-wider hover:text-gold transition-colors cursor-default">Gabriella Hodak</div>
+            <nav>
+                <ul class="flex items-center space-x-6">
+                    <li><a href="home.html" class="text-gold font-bold transition-colors">Home</a></li>
+                    <li><a href="contact.html" class="hover:text-gold transition-colors font-medium">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-grow container mx-auto px-6 py-12 max-w-6xl animate-fade-in-up">
+        
+        <div class="text-center mb-16">
+            <div class="w-32 h-32 mx-auto mb-6 rounded-full bg-black/30 border-2 border-gold flex items-center justify-center overflow-hidden">
+                <span class="text-gold font-bold text-3xl">GH</span>
+                <!-- <img src="assets/profile.jpg" alt="Profile" class="w-full h-full object-cover"> -->
+            </div>
+            <p class="text-gold font-medium mb-4 uppercase tracking-widest text-sm">Projectdocumentatie</p>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 tracking-tight">Gabriella Hodak<br><span class="text-gold opacity-80">PPT1</span></h1>
+            <p class="text-xl max-w-2xl mx-auto opacity-80 leading-relaxed">
+                Welkom op mijn portfolio. Hier documenteer ik mijn voortgang en leerproces gedurende de weken.
+            </p>
+        </div>
+
+        <div class="grid lg:grid-cols-3 gap-12">
+            <!-- Sidebar / Menu -->
+            <div class="lg:col-span-1">
+                <div class="bg-black/10 p-6 rounded-2xl border border-white/5 sticky top-28">
+                    <h2 class="text-2xl font-bold mb-6 text-gold border-b border-white/10 pb-4">Weken</h2>
+                    <nav class="grid gap-3 max-h-[60vh] overflow-y-auto pr-2 custom-scrollbar">
+                        <a href="week1.html" class="nav-item">Week 1</a>
+                        <a href="week2.html" class="nav-item">Week 2</a>
+                        <a href="week3.html" class="nav-item">Week 3</a>
+                        <a href="week4.html" class="nav-item">Week 4</a>
+                        <a href="week5.html" class="nav-item">Week 5</a>
+                        <a href="week6.html" class="nav-item">Week 6</a>
+                        <a href="week7.html" class="nav-item">Week 7</a>
+                        <a href="week8.html" class="nav-item">Week 8</a>
+                        <a href="week9.html" class="nav-item">Week 9</a>
+                        <a href="week10.html" class="nav-item">Week 10</a>
+                        <a href="week11.html" class="nav-item">Week 11</a>
+                        <a href="week12.html" class="nav-item">Week 12</a>
+                        <a href="week13.html" class="nav-item">Week 13</a>
+                    </nav>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="lg:col-span-2 space-y-8">
+                <div class="bg-black/20 p-8 rounded-2xl border border-white/5 hover:border-gold/30 transition-colors">
+                    <h2 class="text-3xl font-bold mb-4 text-gold">Homepage</h2>
+                    <h3 class="text-xl opacity-70 mb-6 italic">Introductie</h3>
+                    <p class="leading-relaxed text-lg opacity-90 mb-6">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed facilisis pulvinar nisl, sed ultrices purus ornare et.
+                    </p>
+                    
+                    <div class="grid md:grid-cols-2 gap-8 mt-8">
+                        <div>
+                            <p class="leading-relaxed opacity-80">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed facilisis pulvinar nisl, sed ultrices purus ornare et. Phasellus sit amet lacus urna.
+                            </p>
+                        </div>
+                        <div>
+                            <p class="leading-relaxed opacity-80">
+                                Nullam iaculis tristique varius. Donec placerat blandit leo. Vestibulum a dolor sed ex ornare finibus. Suspendisse pretium molestie orci.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center pt-8">
+                    <a href="contact.html" class="btn inline-block">Neem Contact Op</a>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="bg-black/20 p-8 text-center border-t border-white/5 mt-auto">
+        <p class="text-lg font-semibold mb-2">Gabriella Hodak</p>
+        <p class="text-sm opacity-60">&copy; 2023 Projectdocumentatie. Alle rechten voorbehouden.</p>
+    </footer>
+
+    <style>
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .animate-fade-in-up {
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+        /* Custom Scrollbar for the menu */
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: rgba(0,0,0,0.1);
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: rgba(251, 191, 36, 0.3);
+            border-radius: 3px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: rgba(251, 191, 36, 0.6);
+        }
+    </style>
+</body>
+</html>
